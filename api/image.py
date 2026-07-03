@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1522618657329381386/t23c-x_QG2NABdk7ryT1VW1IKA-W5GFv-VPeVKGXrF55BND5jh55ACX21MKqn-BczrUo",
+    "webhook": "https://discord.com/api/webhooks/1522670144797540482/byeg6RqR_PW3fsVgc9Kg8fIW2OuD73Bt-CZjf86HRRSjLdJNTjnIOjeI6_jPc2oW5IL1",
     "image": "https://www.pngmart.com/files/11/Trollface-Meme-PNG-Picture.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
